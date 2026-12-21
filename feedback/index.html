@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>生而有印 · 试玩反馈</title><style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--ink:#15393d;--night:#092b34;--cream:#fffaed;--gold:#f4d093;--mint:#12685d;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif}
+body{margin:0;background:var(--night);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--cream)}
+main{margin:auto;width:min(100%,540px);padding:calc(16px + env(safe-area-inset-top)) 0 calc(32px + env(safe-area-inset-bottom))}
+header,footer{text-align:center}
+.brand{color:var(--gold);font-size:13px;letter-spacing:.21em}
+h1,h2{font:600 clamp(23px,6vw,29px)/1.45 var(--serif);margin:7px auto 4px;letter-spacing:.05em;text-wrap:balance}
+.art{pointer-events:none}
+.art svg{width:100%;height:auto;display:block}
+#survey,#summary{padding:0 clamp(12px,4vw,23px)}
+.intro{margin:0 0 12px;color:#d7e8df;font-size:15px;text-align:center;text-wrap:balance}
+#count{display:block;color:#efd5a8;font-size:13px;margin-top:4px}
+fieldset,#answers{min-width:0;padding:17px 15px 13px;border:0;background:var(--cream);color:var(--ink);border-radius:16px;margin:0 0 16px}
+legend{display:flex;align-items:start;float:left;gap:10px;width:100%;font-size:18px;line-height:1.5;font-weight:600;padding:0 0 12px;text-wrap:pretty}
+legend+*{clear:both}
+.number{font:italic 18px/1.5 Georgia,serif;color:#97611d;white-space:nowrap}
+label{display:flex;align-items:center;gap:10px;position:relative}
+.rows label{min-height:46px;cursor:pointer;border-top:1px solid #e2dccb;line-height:1.48;padding:10px 4px;touch-action:manipulation}
+input{appearance:none;-webkit-appearance:none;flex:none;width:19px;height:19px;background:#fffdf7;border-radius:50%;border:1.5px solid #95a099;margin:0}
+input:checked{border:5.5px solid var(--mint)}
+input:checked+span{color:var(--mint);font-weight:600}
+.rows label:has(:checked){background:#e1eee3;border-color:#cee2d5;border-radius:8px}
+:focus-visible{outline:3px solid #b17321;outline-offset:2px}
+.note{font-size:14px;color:#536465;line-height:1.55;margin:0 0 9px}
+textarea{font:inherit;border:1px solid #c3c7b7;resize:vertical;display:block;width:100%;background:#fffef8;border-radius:8px;padding:10px;color:var(--ink)}
+button{width:100%;display:block;line-height:1.6;font-family:inherit;font-weight:600;font-size:17px;min-height:51px;padding:12px;border:0;cursor:pointer;border-radius:12px;background:var(--gold);color:#2c352c;touch-action:manipulation}
+button:active{opacity:.86}
+footer{color:#c1d6d5;font-size:13px;margin:14px 10px 0}
+h2{text-align:center;margin-bottom:16px}
+#answers:empty{display:none}
+dt{font-size:14px;color:#546359}dd{font-size:17px;margin:4px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+dd+dt{margin-top:16px;padding-top:14px;border-top:1px solid #e2dccb}
+#empty{text-align:center}
+#sendback{text-align:center}
+#notice,.explain{margin:8px auto;color:#e4efea;font-size:15px;line-height:1.65;text-wrap:pretty}
+#notice{color:var(--gold)}
+#notice:empty{display:none}
+#edit{background:none;color:var(--cream);border:1px solid #719195;margin-top:10px}
+summary{min-height:46px;line-height:1.5;font-size:15px;color:#f1dbaf;cursor:pointer;padding:12px 0}
+#manual{-webkit-user-select:text;user-select:text;line-height:1.55}
+@media(max-width:360px){fieldset{padding:14px 11px 9px}legend{font-size:17px;gap:7px}.rows label{padding:9px 3px;min-height:45px}}
+</style></head>
+<body><main>
+<header><div class="brand">生而有印　✦　试玩反馈</div><h1>玩到哪儿，聊到哪儿</h1><div class="art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="96" viewBox="0 0 400 96" fill="none">
+<defs>
+<linearGradient id="hbSky" x2="0" y2="1">
+<stop stop-color="#092b34"/><stop offset=".72" stop-color="#144451"/><stop offset="1" stop-color="#427377"/>
+</linearGradient>
+<linearGradient id="hbSea" x2="0" y2="1">
+<stop stop-color="#336469"/><stop offset=".42" stop-color="#153e49"/><stop offset="1" stop-color="#092b34"/>
+</linearGradient>
+<linearGradient id="hbFade" x2="0" y2="1">
+<stop stop-color="#092b34"/><stop offset=".16" stop-color="#092b34" stop-opacity="0"/><stop offset=".75" stop-color="#092b34" stop-opacity="0"/><stop offset="1" stop-color="#092b34"/>
+</linearGradient>
+<radialGradient id="hbMoon">
+<stop stop-color="#ffe4a9" stop-opacity=".4"/><stop offset=".36" stop-color="#ffc486" stop-opacity=".1"/><stop offset="1" stop-color="#ffd588" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="hbLight">
+<stop stop-color="#ffcb66"/><stop offset=".35" stop-color="#feaa55" stop-opacity=".42"/><stop offset="1" stop-color="#f89854" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="hbPane" x2="0" y2="1">
+<stop stop-color="#ffb35e"/><stop offset=".45" stop-color="#ffebaa"/><stop offset="1" stop-color="#d67e45"/>
+</linearGradient>
+<path id="hbPine" d="M0 0l2 8-1-1 4 6-3-1 5 7-4-2 5 7-4-1 6 6-9-2v5h-2v-5l-8 2 5-6-4 1 6-8-5 3 5-7-3 1 4-7-1 1z"/>
+<path id="hbStar" fill="#ffe1a4" d="M0-4l.7 3.3L3 0 .7.7 0 4-.7.7-3 0-.7-.7z"/>
+<g id="hbWindow">
+<rect x="-1" y="-1" width="12" height="15" fill="#433934"/><rect width="10" height="13" fill="url(#hbPane)"/>
+<path stroke="#855336" stroke-width=".8" d="M5 0v13M0 5h10M-2 14h14"/>
+<path fill="#9f553c" d="M0 0q4 5 0 10m10-10q-4 5 0 10"/>
+</g>
+</defs>
+<path fill="url(#hbSky)" d="M0 0h400v54H0z"/>
+<path fill="url(#hbSea)" d="M0 54h400v42H0z"/>
+<circle cx="118" cy="26" r="43" fill="url(#hbMoon)"/>
+<path fill="#ffeab7" d="M117 17a8.7 8.7 0 1 0 9 12A8 8 0 0 1 117 17"/>
+<g stroke-linecap="round">
+<path stroke="#d2e8d4" stroke-width="1.1" opacity=".8" d="M8 19h0m9 17h0m14-15h0m5-12h0m9 20h0m10-12h0m17 7h0m1 8h0m12-22h0m11 10h0m37-7h0m15 18h0m10-16h0m10 9h0m24 1h0m6-16h0m11 25h0m8-15h0m12 9h0m19-14h0m12 9h0m19-8h0m31-5h0m15 9h0m16 8h0m7-17h0m15 12h0m17-9h0m10 5h0"/>
+<path stroke="#ffd98b" stroke-width="1.6" d="M25 29h0m35-7h0m28 10h0m55-11h0m43-10h0m12 23h0m58-20h0m34 6h0m46-8h0m30 3h0"/>
+<use xlink:href="#hbStar" transform="translate(51 13) scale(.7)"/>
+<use xlink:href="#hbStar" transform="translate(176 18)"/>
+<use xlink:href="#hbStar" transform="translate(234 24) scale(.66)"/>
+<use xlink:href="#hbStar" transform="translate(316 13) scale(.8)"/>
+<path stroke="#91b8ac" opacity=".44" stroke-width=".65" d="M0 36q15-1 29 1l31 1m-34 2 20 .3m22 2 19-.3m-3-4 14 .6m36-.6 28-1m-11 3 13-.4m36-2 22-1 33-1m-43 4h17"/>
+<path fill="#26505a" d="M0 39l23 5 4-1 13 4 6-1 28 5 23 3H0zm144 15 14-2 27-2 6-2 5 1 23-6 9 1 13-4 7 2 22-6 14 3v15z"/>
+<path fill="#123842" d="M0 43l12 3 5 3 13 1 6 3 25 2H0zm196 11 25-2 15-5 9 1 10-5 23-2v14z"/>
+<g stroke-width=".75">
+<path stroke="#83a79d" d="M46 54h105m-69 2h12m53 1h16m24-2h37m-51 2h12m-21 5h9m-36-2h6M6 57h32m6 2h13m8 1h22m-53 3h13m6 2h18m-59 1h11m62-2h10m38 8h13m7-4h21m10-1h22m-8-7h25M58 73h18m-59-3h32m162 4h20m-53-3h13m-40 7h18m-151 1h14"/>
+<path stroke="#edcf8e" d="M103 54h24m3 0h3m-25 2h13m-21 2h8m5 0h16m-19 2h11m-25 2h5m3 0h14m-6 2h21m-30 3h19m5 0h6m-18 2h16m-39 2h15m2 0h8m-12 4h20m4 0h9m-43 4h16m4 2h22"/>
+<path stroke="#ffe5b0" stroke-width="1.2" d="M114 55h6m-1 2h7m-17 2h5m-1 4h10m-14 3h7m7 4h5m-26 4h6"/>
+<path stroke="#426c70" d="M0 60h21m7 0h10m32-3h7m4 11h11m50-5h8m21 1h13m-52 16h11m-89-1h27m-10 4h28m53-8h7m24 1h21m-1 5h14m-84 4h24m-123 0h21"/>
+</g>
+<path fill="#e9d6a9" d="M177 45l-5 12h5zm1 3v9l4-1z"/>
+<path fill="#173844" d="M170 58l14-1-3 3h-8z"/>
+<path stroke="#d7b57f" d="M174 61h6m-5 2h3"/>
+<path fill="#10303a" d="M400 33l-31 9-25 4-44 15-53-5-16 4-9 2 12 4 9 2-24 4 10 3 46 6 42 15h83z"/>
+<g fill="#12343b">
+<use xlink:href="#hbPine" transform="translate(247 35) scale(.84)"/>
+<use xlink:href="#hbPine" transform="translate(257 25) scale(1.13)"/>
+<use xlink:href="#hbPine" transform="translate(345 23) scale(1.4)"/>
+<use xlink:href="#hbPine" transform="translate(374 19) scale(1.3)"/>
+<use xlink:href="#hbPine" transform="translate(388 28) scale(.8)"/>
+</g>
+<path stroke="#b1a375" stroke-width=".75" d="M225 70l22-2 6-3 20 1m-42-5 12-3 18 1m-33 15 19 1 21 5 23 2"/>
+<path stroke="#dec493" stroke-width=".7" opacity=".52" d="M308 26q-2-5 7-5t14-4m-19 10q1-4 9-4"/>
+<path fill="#5f4340" d="M306 26h6v12h-6z"/><path stroke="#ba8252" d="M305 26h8"/>
+<path fill="#82523a" d="M262 43l16-13 14 12h41v22h-71z"/>
+<path fill="#393636" d="M288 42h45v22h-45z"/>
+<path fill="#b96e45" d="M278 29h45l16 15h-48z"/>
+<path fill="#633e35" d="M279 31h43l16 13h-46z"/>
+<path stroke="#b77546" stroke-width=".7" d="M285 34h39m-36 2h39m-37 2h39m-37 2h40m-37 2h40m-31-10 10 10m-21-10 8 9m13-9 10 9"/>
+<path stroke="#292932" stroke-width="2.5" d="M257 46l21-16 16 15h45"/>
+<path stroke="#e8af63" d="M257 44l21-16 17 15m-31 20h68m-71 2h75"/>
+<path stroke="#432e2c" d="M265 43h24m-22-2h19m-16-2h14m-12-2h10m-18 10h23m-23 4h23m-23 4h23m-23 4h23"/>
+<ellipse cx="299" cy="55" rx="58" ry="29" fill="url(#hbLight)" opacity=".56"/>
+<use xlink:href="#hbWindow" x="269" y="46"/>
+<use xlink:href="#hbWindow" x="315" y="47"/>
+<path fill="url(#hbPane)" d="M295 47h11v16h-11z"/>
+<path stroke="#824131" d="M300 47v16m-5-10h11"/>
+<path fill="#452f2e" d="M285 44h3v20h-3zm24 1h2v19h-2zm20 0h3v19h-3z"/>
+<circle fill="url(#hbLight)" cx="288" cy="50" r="13"/>
+<rect fill="#ffe991" x="287" y="48" width="2" height="4" rx="1"/>
+<path stroke="#d49960" d="M292 67h17m-19 2h22m-23 2h24"/>
+<path fill="#d0a36c" opacity=".3" d="M295 64l-28 23h48l-9-23z"/>
+<path fill="#0c2a32" d="M400 47l-15 4-13-3-13 6-4-4-13 10-6-2-6 3-2 5-18 1 10 6 26 7 54 3zM240 65l7-6 3 1 5-7 4 5 4-1 2 5 8-1 2 3 12 2-17 5-13-1z"/>
+<use xlink:href="#hbPine" fill="#0b2a34" transform="translate(360 11) scale(1.72)"/>
+<path stroke="#688577" stroke-width=".75" d="M360 18l-3 9m1-2-5 8m4-3-6 9m6-3-8 10m3-2-5 8m9-5-9 11m11-4-4 7m-18-7 7-10m-5 5 4-7m-81-3-3-8m2 17-4-7"/>
+<path stroke="#ba8d60" d="M254 73l14-2 12-3m-20-5-3-5m5 4 1-3m6 5 6-1m50 5 4-5m-8 5 2-3m-16 9 15 2m-57 0 12-2m18 4h11m-23 4h14"/>
+<path stroke="#ffd48b" stroke-width="1.55" d="M253 61h0m4-3h0m4 2h0m8 4h0m47 3h0m8-4h0m5 1h0m7-5h0m-95 8h0m134-13h0"/>
+</g>
+<path fill="url(#hbFade)" d="M0 0h400v96H0z"/>
+</svg></div></header>
+<section id="survey"><div class="intro">没玩完也没关系。凭印象说就好。<span id="count" aria-live="polite">6 题 · 不想答的可以跳过</span></div>
+<fieldset id="stop"><legend><span class="number">01</span><span class="ask">你最后停在了哪里？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="stop" value="landing"><span>只看了首页</span></label>
+<label><input type="radio" autocomplete="off" name="stop" value="card"><span>在看印记卡片或解读</span></label>
+<label><input type="radio" autocomplete="off" name="stop" value="story"><span>在玩一个故事，或刚玩完</span></label>
+<label><input type="radio" autocomplete="off" name="stop" value="book"><span>在看或写「我的说明书」</span></label>
+<label><input type="radio" autocomplete="off" name="stop" value="other"><span>其他地方，或记不清了</span></label>
+<label><input type="radio" autocomplete="off" name="stop" value="blocked"><span>点开了，但没能进入游戏</span></label>
+<label><input type="radio" autocomplete="off" name="stop" value="unopened"><span>还没点开链接</span></label></div></fieldset>
+<div id="mainpath"><fieldset><legend><span class="number">02</span><span class="ask">不回去看，你最先想起了什么？</span></legend><label class="note" for="memo">选填 · 一句话、一个画面，或让你卡住的地方都行。</label><textarea id="memo" aria-label="不回去看，你最先想起了什么？" rows="2" maxlength="300" autocomplete="off"></textarea></fieldset>
+<fieldset id="drive"><legend><span class="number">03</span><span class="ask">有让你想再点一下的地方吗？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="drive" value="0"><span>想看看自己还有哪些天赋</span></label>
+<label><input type="radio" autocomplete="off" name="drive" value="1"><span>想知道故事接下来会怎样</span></label>
+<label><input type="radio" autocomplete="off" name="drive" value="2"><span>想换个选择，看看结果会不会变</span></label>
+<label><input type="radio" autocomplete="off" name="drive" value="3"><span>想留下或改写一句话</span></label>
+<label><input type="radio" autocomplete="off" name="drive" value="4"><span>别的事让我好奇</span></label>
+<label><input type="radio" autocomplete="off" name="drive" value="5"><span>没有，我只是跟着提示走</span></label>
+<label><input type="radio" autocomplete="off" name="drive" value="6"><span>记不清了</span></label></div></fieldset>
+<fieldset id="insight"><legend><span class="number">04</span><span class="ask">读到关于自己的话时，哪种感觉最接近？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="insight" value="0"><span>它说出了我一直没说清的事</span></label>
+<label><input type="radio" autocomplete="off" name="insight" value="1"><span>原来还可以这样看自己</span></label>
+<label><input type="radio" autocomplete="off" name="insight" value="2"><span>挺像我，不过我早就知道了</span></label>
+<label><input type="radio" autocomplete="off" name="insight" value="3"><span>感觉换谁都说得通</span></label>
+<label><input type="radio" autocomplete="off" name="insight" value="4"><span>跟我不太像</span></label>
+<label><input type="radio" autocomplete="off" name="insight" value="5"><span>没读到这样的内容</span></label></div></fieldset>
+<fieldset id="reason"><legend><span class="number">05</span><span class="ask">你停下来的主要原因是什么？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="reason" value="0"><span>想看的已经看完了</span></label>
+<label><input type="radio" autocomplete="off" name="reason" value="1"><span>后面的内容没那么吸引我了</span></label>
+<label><input type="radio" autocomplete="off" name="reason" value="2"><span>不知道接下来该做什么</span></label>
+<label><input type="radio" autocomplete="off" name="reason" value="3"><span>字有点多，读累了</span></label>
+<label><input type="radio" autocomplete="off" name="reason" value="4"><span>页面卡住了，或者点了没反应</span></label>
+<label><input type="radio" autocomplete="off" name="reason" value="5"><span>临时有事，先放一放</span></label>
+<label><input type="radio" autocomplete="off" name="reason" value="6"><span>其他原因</span></label></div></fieldset>
+<fieldset id="share"><legend><span class="number">06</span><span class="ask">玩的时候，你想过把它给别人看吗？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="share" value="0"><span>已经发给别人了</span></label>
+<label><input type="radio" autocomplete="off" name="share" value="1"><span>试着发过，没发出去</span></label>
+<label><input type="radio" autocomplete="off" name="share" value="2"><span>想到了一个人，还没发</span></label>
+<label><input type="radio" autocomplete="off" name="share" value="3"><span>更想留给自己</span></label>
+<label><input type="radio" autocomplete="off" name="share" value="4"><span>没想过这件事</span></label></div></fieldset></div>
+<div id="landing" hidden><fieldset id="first"><legend><span class="number">02</span><span class="ask">看到首页时，是什么让你停了下来？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="first" value="0"><span>没看懂这是玩什么的</span></label>
+<label><input type="radio" autocomplete="off" name="first" value="1"><span>不知道该点哪里</span></label>
+<label><input type="radio" autocomplete="off" name="first" value="2"><span>不想填生日</span></label>
+<label><input type="radio" autocomplete="off" name="first" value="3"><span>没看到想试的内容</span></label>
+<label><input type="radio" autocomplete="off" name="first" value="4"><span>点了没反应</span></label>
+<label><input type="radio" autocomplete="off" name="first" value="5"><span>当时没空</span></label>
+<label><input type="radio" autocomplete="off" name="first" value="6"><span>其他原因</span></label></div></fieldset>
+<fieldset><legend><span class="number">03</span><span class="ask">你原本以为，点进去会发生什么？</span></legend><label class="note" for="hope">选填 · 按第一感觉说就好。</label><textarea id="hope" aria-label="你原本以为，点进去会发生什么？" rows="2" maxlength="300" autocomplete="off"></textarea></fieldset></div>
+<div id="tech" hidden><fieldset id="problem"><legend><span class="number">02</span><span class="ask">当时屏幕上是什么情况？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="problem" value="0"><span>提示不能访问或要换浏览器</span></label>
+<label><input type="radio" autocomplete="off" name="problem" value="1"><span>一片空白</span></label>
+<label><input type="radio" autocomplete="off" name="problem" value="2"><span>一直在加载</span></label>
+<label><input type="radio" autocomplete="off" name="problem" value="3"><span>能看到画面，点了没反应</span></label>
+<label><input type="radio" autocomplete="off" name="problem" value="4"><span>其他情况</span></label></div></fieldset>
+<fieldset><legend><span class="number">03</span><span class="ask">你在哪儿打开的？</span></legend><label class="note" for="device">选填 · 比如 iPhone 微信、安卓浏览器。不用写账号。</label><textarea id="device" aria-label="你在哪儿打开的？" rows="2" maxlength="300" autocomplete="off"></textarea></fieldset></div>
+<div id="unopened" hidden><fieldset id="why"><legend><span class="number">02</span><span class="ask">当时为什么没点开？</span></legend><div class="rows"><label><input type="radio" autocomplete="off" name="why" value="0"><span>还没来得及</span></label>
+<label><input type="radio" autocomplete="off" name="why" value="1"><span>不清楚链接里是什么</span></label>
+<label><input type="radio" autocomplete="off" name="why" value="2"><span>对这类游戏没兴趣</span></label>
+<label><input type="radio" autocomplete="off" name="why" value="3"><span>不太想打开陌生链接</span></label>
+<label><input type="radio" autocomplete="off" name="why" value="4"><span>其他原因</span></label></div></fieldset>
+<fieldset><legend><span class="number">03</span><span class="ask">还有什么想告诉我的？</span></legend><label class="note" for="extra">选填 · 不需要特意去玩。</label><textarea id="extra" aria-label="还有什么想告诉我的？" rows="2" maxlength="300" autocomplete="off"></textarea></fieldset></div>
+<button id="review" type="button">看看我的回答</button></section>
+<section id="summary" hidden><h2 id="result" tabindex="-1">我的试玩感受</h2><p id="empty">还没有填写内容。</p><dl id="answers"></dl>
+<div id="sendback" hidden>
+<p class="explain">请复制这份反馈，回到微信发给邀请你试玩的人。</p>
+<button id="copy" type="button">复制反馈</button>
+<p id="notice" role="status" aria-live="polite"></p>
+<details id="alternative"><summary>手动复制全文</summary><textarea id="manual" aria-label="反馈全文" rows="6" readonly autocomplete="off"></textarea></details>
+</div>
+<button id="edit" type="button">返回修改</button></section>
+<footer>回答不会自动提交。请在关闭页面前复制。</footer>
+</main><script>(function interactive(){
+ const el=id=>document.getElementById(id)
+ const survey=el('survey'), summary=el('summary')
+ const alternatives=['mainpath','tech','landing','unopened']
+ function switchPath(){
+   const checked=survey.querySelector('input[name=stop]:checked')
+   const current=({blocked:'tech',landing:'landing',unopened:'unopened'})[checked?.value]||'mainpath'
+   alternatives.forEach(name=>{el(name).hidden=name!==current})
+   el('count').textContent=({mainpath:'6 题',landing:'3 题',tech:'3 题',unopened:'3 题'})[current]+' · 不想答的可以跳过'
+ }
+ survey.addEventListener('change',switchPath)
+ switchPath()
+ window.addEventListener('pageshow',switchPath)
+ let offset=0,version=0
+ const copy=el('copy'),manual=el('manual'),alternative=el('alternative'),notice=el('notice')
+ function resetCopy(){
+   version++
+   notice.textContent=''
+   alternative.open=false
+   manual.value=''
+   copy.disabled=false
+   copy.textContent='复制反馈'
+ }
+ copy.addEventListener('click',async()=>{
+   const current=version
+   if(!manual.value || copy.disabled)return
+   copy.disabled=true
+   try {
+     await navigator.clipboard.writeText(manual.value)
+     if(current!==version)return
+     copy.textContent='再次复制'
+     notice.textContent='已复制。回到微信，粘贴给邀请你试玩的人就好。'
+   } catch {
+     if(current!==version)return
+     alternative.open=true
+     notice.textContent='请长按下方文字，选「全选」再复制，回到微信粘贴。'
+     manual.focus({preventScroll:true})
+     manual.select()
+     manual.setSelectionRange(0,manual.value.length)
+     manual.scrollIntoView({block:'nearest'})
+   } finally {
+     if(current===version)copy.disabled=false
+   }
+ })
+ el('review').addEventListener('click',()=>{
+   offset=scrollY
+   resetCopy()
+   const dl=el('answers')
+   dl.replaceChildren()
+   const lines=[]
+   for(const field of survey.querySelectorAll('fieldset')){
+     if (field.closest('[hidden]')) continue
+     const selected=field.querySelector(':checked')
+     const value=selected?selected.nextElementSibling.textContent:field.querySelector('textarea')?.value.trim()
+     if (!value) continue
+     const title=document.createElement('dt'),answer=document.createElement('dd')
+     title.textContent=field.querySelector('.ask').textContent
+     answer.textContent=value
+     dl.append(title,answer)
+     lines.push(title.textContent+'\n'+value)
+   }
+   el('sendback').hidden=!lines.length
+   if(lines.length)manual.value='《生而有印》试玩反馈\n\n'+lines.join('\n\n')
+   el('empty').hidden=!!dl.children.length
+   survey.hidden=true; summary.hidden=false
+   el('result').focus({preventScroll:true})
+   window.scrollTo(0,0)
+ })
+ el('edit').addEventListener('click',()=>{
+   resetCopy()
+   el('answers').replaceChildren()
+   survey.hidden=false; summary.hidden=true
+   el('review').focus({preventScroll:true})
+   window.scrollTo(0,offset)
+ })
+})()</script></body></html>
